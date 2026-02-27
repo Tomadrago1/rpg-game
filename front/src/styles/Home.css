@@ -1,0 +1,25 @@
+/* Estilos para Home - Diseño sobrio */
+
+main {
+  max-width: 600px;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 32px;
+  color: #111827;
+}
+
+p {
+  color: #6b7280;
+  font-size: 16px;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+button {
+  padding: 12px 32px;
+  font-size: 15px;
+}

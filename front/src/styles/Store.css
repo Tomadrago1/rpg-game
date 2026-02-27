@@ -1,0 +1,104 @@
+/* Estilos para Store - Diseño sobrio */
+
+main {
+  max-width: 800px;
+  padding: 40px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 32px;
+  font-size: 28px;
+  color: #111827;
+}
+
+ul {
+  padding: 20px;
+  margin-bottom: 16px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+ul:hover {
+  background: #f3f4f6;
+  border-color: #d1d5db;
+}
+
+li {
+  padding: 8px 0;
+  color: #1f2937;
+  font-size: 14px;
+}
+
+li:first-child {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+li:not(:first-child):not(:last-child) {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+li strong {
+  color: #374151;
+  min-width: 80px;
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+ul button {
+  margin-top: 16px;
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  background: #10b981;
+}
+
+ul button:hover {
+  background: #059669;
+}
+
+ul button:disabled {
+  background: #9ca3af;
+}
+
+main > label {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  margin: 16px 0;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+main > label:first-of-type {
+  color: #dc2626;
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+}
+
+main > label:last-of-type {
+  color: #047857;
+  background: #d1fae5;
+  border: 1px solid #10b981;
+}
+
+main > button:last-child {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 15px;
+  background: #6b7280;
+}
+
+main > button:last-child:hover {
+  background: #4b5563;
+}
